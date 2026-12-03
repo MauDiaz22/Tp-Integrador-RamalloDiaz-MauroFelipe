@@ -18,13 +18,13 @@ En el repositotio se encuentran tres partes
 
 ## Comandos principales utilizados
 
-git init
-git status
-git add .
-git commit -m
-git log
-git push -u
-git pull
+- git init
+- git status
+- git add .
+- git commit -m
+- git log
+- git push -u
+- git pull
 
 ## Autor
 
