@@ -9,5 +9,7 @@ int main(){
         printf("Ingrese codigo de carrera");
         scanf("%d", &cod);
         printf("Ingrese cantida de alumnos");
+        riesgo(est);
     }
+    return 0;
 }
