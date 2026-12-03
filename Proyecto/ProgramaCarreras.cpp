@@ -13,3 +13,14 @@ int main(){
     }
     return 0;
 }
+ void riesgo (int est){
+    if (est > 30){
+        printf("Carrera Sin riesgo");
+    }
+    else{
+        if (est < 10)
+        printf("Cerrar carrera");
+        else 
+        printf("Prestar atencion a Carrera");
+    }
+ }
